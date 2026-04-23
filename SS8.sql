@@ -66,4 +66,4 @@ WHERE end_date IS NULL;
 
 
 DELETE FROM Project
-WHERE start_date > 2024-02-01;
+WHERE start_date < 2024-02-01;
